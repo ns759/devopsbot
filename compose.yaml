@@ -1,0 +1,9 @@
+﻿services:
+  devopsbot:
+    image: devopsbot
+    build:
+      context: .
+      dockerfile: DevOpsBot/Dockerfile
+    environment:
+      - TOKEN=${TOKEN}
+

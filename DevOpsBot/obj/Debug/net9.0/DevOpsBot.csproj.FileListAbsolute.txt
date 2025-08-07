@@ -54,3 +54,4 @@
 /Users/nickbezverkhnii/RiderProjects/DevOpsBot/DevOpsBot/obj/Debug/net9.0/ref/DevOpsBot.dll
 /Users/nickbezverkhnii/RiderProjects/DevOpsBot/DevOpsBot/bin/Debug/net9.0/DotNetEnv.dll
 /Users/nickbezverkhnii/RiderProjects/DevOpsBot/DevOpsBot/bin/Debug/net9.0/Sprache.dll
+/Users/nickbezverkhnii/RiderProjects/DevOpsBot/DevOpsBot/obj/Debug/net9.0/DevOpsBot.sourcelink.json

@@ -14,6 +14,7 @@ public class BotHost
     public BotHost(string token, ILogger<BotHost> logger)
     {
         _token = token;
+        //_token = Environment.GetEnvironmentVariable("TOKEN");
         _logger = logger; 
         _bot = new TelegramBotClient(token);
     }

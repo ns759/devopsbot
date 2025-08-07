@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DevOpsBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92919f1e1ad6db37bd4f0868c2f0fc8d3972e8a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("DevOpsBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DevOpsBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
